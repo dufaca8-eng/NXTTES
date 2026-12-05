@@ -1,0 +1,24 @@
+name: NXT_HOME
+version: 1.1.0
+main: br.com.nxt.home.NxtHomePlugin
+api-version: '1.21'
+softdepend: [Vault, LuckPerms]
+commands:
+  homeclaim:
+    description: Abre o menu de proteção do NXT_HOME
+    usage: /homeclaim
+    aliases: [claims, terreno]
+    permission: nxthome.use
+  claimadmin:
+    description: Administração do NXT_HOME
+    usage: /claimadmin
+    permission: nxthome.admin
+  nxtclaim:
+    description: Ferramentas e gerenciamento de terrenos NXT_HOME
+    usage: /nxtclaim <pos1|pos2|criar|info|remover|addmember|delmember|reload>
+    permission: nxthome.use
+permissions:
+  nxthome.admin:
+    default: op
+  nxthome.use:
+    default: true

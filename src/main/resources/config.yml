@@ -1,0 +1,60 @@
+# NXT_HOME - Proteção de terrenos
+settings:
+  language: pt_BR
+  prefix: '&8[&5NXT_HOME&8] &7'
+  claim-worlds: [] # vazio = todos os mundos habilitados
+  require-vault: false
+  require-luckperms: false
+
+claims:
+  default-blocks: 300
+  # Valores finais de preços serão definidos separadamente.
+  blocks-per-purchase: 300
+  purchase-price: 0.0
+  max-claims-default: 1
+  preserve-claimplus-data: true
+  migration:
+    enabled: true
+    backup-before-import: true
+    disable-claimplus-after-validation: false
+
+limits:
+  # Multiplicador solicitado: quantidades iniciais, pacotes e limites por cargo x3.
+  multiplier: 3
+  groups:
+    default:
+      blocks: 900
+    vip:
+      blocks: 3000
+
+visuals:
+  border:
+    enabled: true
+    color: PURPLE
+    particle: DUST
+    animation: true
+    interval-ticks: 2
+  area-label:
+    enabled: true
+    show-square-dimensions: true
+  hologram:
+    enabled: true
+    provider: text-display
+    lines:
+      - '&5&lNXT HOME'
+      - '&fDono: &d%owner%'
+      - '&fÁrea: &d%width%x%length%'
+
+permissions:
+  defaults:
+    build: false
+    pvp: false
+    ender-pearl: false
+    fly: false
+  gui:
+    enabled: true
+    admin-menu: true
+
+storage:
+  type: YAML
+  autosave-seconds: 60
